@@ -55,6 +55,8 @@ PRAKRITI/
 └── vite.config.js
 ```
 
+## Live: https://prakriti-pi.vercel.app/
+
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
